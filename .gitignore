@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+activity.log
+output/analysis.json
+output/scheduling_comparison.csv
+output/scheduling_comparison.png
